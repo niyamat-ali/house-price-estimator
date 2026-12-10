@@ -140,8 +140,8 @@ Python, pandas, NumPy, scikit-learn, XGBoost, Plotly, Streamlit, joblib, Google 
 
 ## Author
 
-**Your Name**
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username) | your.email@example.com
+**Niyamat ali murtaza**
+[LinkedIn](https://linkedin.com/in/niyamat-ali) | [GitHub](https://github.com/niyamat-ali) | niyamat.tech@gmail.com
 
 ## Acknowledgements
 
