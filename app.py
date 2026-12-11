@@ -272,7 +272,7 @@ inside a scikit-learn pipeline, rare neighbourhoods grouped, and models compared
 - Estimates for unusual properties or small neighbourhoods are less reliable.
 - This is a learning project and not a professional valuation.
 
-Built by **[Your Name]** | [GitHub](https://github.com/your-username) | [LinkedIn](https://linkedin.com/in/your-profile)
+Built by **Niyamat Ali** | [GitHub](https://github.com/niyamat-ali) | [LinkedIn](https://linkedin.com/in/niyamat-ali)
         """
     )
 
