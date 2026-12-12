@@ -2,7 +2,7 @@
 
 A machine learning web app that estimates the asking price of a house or flat in five major Pakistani cities (Karachi, Lahore, Islamabad, Rawalpindi and Faisalabad), with a likely price range and interactive market charts.
 
-**Live demo:** [add your Streamlit link here](https://your-app-name.streamlit.app)
+**Live demo:** https://house-price-estimator-analyzer.streamlit.app/
 
 <!-- Add 2-3 screenshots: create an "images" folder, upload them, and uncomment the lines below
 ![Price Predictor](images/predictor.png)
